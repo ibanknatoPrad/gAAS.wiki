@@ -1,0 +1,1 @@
+[GaAs Wafer and Epiwafer Market: RF, Photonics, LED, Display and PV Applications 2020](https://www.i-micronews.com/products/gaas-wafer-and-epiwafer-market-rf-photonics-led-display-and-pv-applications-2020/?cn-reloaded=1)
