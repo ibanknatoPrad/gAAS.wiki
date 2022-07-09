@@ -1,0 +1,1 @@
+[нhOME  BLOGRAFI  GALLIUM ARSENIDE (GAAS) WAFER: STRUCTURE, PROPERTIES, USES](https://nanografi.com/blog/gallium-arsenide-gaas-wafer-structure-properties-uses-advantages/)
