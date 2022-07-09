@@ -1,0 +1,1 @@
+[Готовые зависимости gAAS](https://gaas.gitbook.io/guide/handy-tools/gaas-prebuilt-package)
