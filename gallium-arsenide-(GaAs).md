@@ -1,0 +1,1 @@
+[gallium arsenide (GaAs)](https://www.techtarget.com/whatis/definition/gallium-arsenide-GaAs)
